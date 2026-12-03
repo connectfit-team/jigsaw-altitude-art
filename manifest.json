@@ -1,0 +1,35 @@
+{
+ "version": 1,
+ "pictures": [
+  {
+   "id": "landscapes_02",
+   "path": "art/landscapes_02.31831a141659.webp",
+   "bytes": 735618,
+   "sha256": "31831a14165915f54d925a18bdde7f154533f479bb468309fc9bb71ba88f4312"
+  },
+  {
+   "id": "photo_mountain_03",
+   "path": "art/photo_mountain_03.94956dbc0129.webp",
+   "bytes": 657474,
+   "sha256": "94956dbc01291ef4b85e4192a4e1dbe87c87807ea38e2cd31404f5245d803a17"
+  },
+  {
+   "id": "animals_01",
+   "path": "art/animals_01.0bfb2abef0d0.webp",
+   "bytes": 178120,
+   "sha256": "0bfb2abef0d087686ce145220afc2f80f5fcb359d1b760434c1735fd8340b0d9"
+  },
+  {
+   "id": "animals_02",
+   "path": "art/animals_02.c0280074e105.webp",
+   "bytes": 315968,
+   "sha256": "c0280074e105c6bf1687b535950d5eed402eacc59b9c5eb68c18a9b8641597cf"
+  },
+  {
+   "id": "animals_03",
+   "path": "art/animals_03.e89b2a75555c.webp",
+   "bytes": 360858,
+   "sha256": "e89b2a75555c81127736f771caf037ae5cb06e45c845fa4981e07aa1f633f300"
+  }
+ ]
+}
