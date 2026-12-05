@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 5,
+ "version": 6,
  "arts": [
   {
    "id": "animals_01",
@@ -19869,7 +19869,12 @@
    "sourceId": "busy-04:seed=240877",
    "theme": "theme_busy",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.426
+   "separation": 3.426,
+   "hi": "art/theme_busy_01.hi.1b18c184af36.webp",
+   "hiBytes": 381378,
+   "hiSha256": "1b18c184af36e43f07b3eb3dae35a61061dd664faf5cc2151462cdb2fc2534ec",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_busy_02",
@@ -19972,7 +19977,12 @@
    "sourceId": "busy-07:seed=240898",
    "theme": "theme_busy",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.273
+   "separation": 4.273,
+   "hi": "art/theme_busy_02.hi.277838eba4b5.webp",
+   "hiBytes": 331630,
+   "hiSha256": "277838eba4b517ff4d6b7b842dbc8ff95480722fd9865456f426fdfdc6b4e677",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_busy_03",
@@ -20075,7 +20085,12 @@
    "sourceId": "busy-23:seed=241010",
    "theme": "theme_busy",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.526
+   "separation": 4.526,
+   "hi": "art/theme_busy_03.hi.fc668e5dee3f.webp",
+   "hiBytes": 342204,
+   "hiSha256": "fc668e5dee3f2a4dc1abc02a580e233c1703180cf6fdb833c9a3e601922126d5",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_busy_04",
@@ -20178,7 +20193,12 @@
    "sourceId": "busy-25:seed=241024",
    "theme": "theme_busy",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.29
+   "separation": 4.29,
+   "hi": "art/theme_busy_04.hi.e1163741b734.webp",
+   "hiBytes": 339270,
+   "hiSha256": "e1163741b734d11c7cc327ede6d7e49c57f63923aa30334f248a3816f2860111",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_busy_05",
@@ -20281,7 +20301,12 @@
    "sourceId": "busy-10:seed=240919",
    "theme": "theme_busy",
    "contentReview": "pass-2026-12-05",
-   "separation": 2.774
+   "separation": 2.774,
+   "hi": "art/theme_busy_05.hi.7c376231b0ef.webp",
+   "hiBytes": 381332,
+   "hiSha256": "7c376231b0ef0a99b82360f9b2fcf57b4f1bffb8b62b38413544a4958a264258",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_busy_06",
@@ -20384,7 +20409,12 @@
    "sourceId": "busy-03:seed=240870",
    "theme": "theme_busy",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.906
+   "separation": 4.906,
+   "hi": "art/theme_busy_06.hi.745426c56320.webp",
+   "hiBytes": 296292,
+   "hiSha256": "745426c56320fb5cfd3c9c04a692eacbf16ef3638cb5675e37848d71b5a3de54",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_busy_07",
@@ -20487,7 +20517,12 @@
    "sourceId": "busy-28:seed=241045",
    "theme": "theme_busy",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.802
+   "separation": 4.802,
+   "hi": "art/theme_busy_07.hi.3383b49c09fc.webp",
+   "hiBytes": 436386,
+   "hiSha256": "3383b49c09fc2ede2e51045fa16b8d2718f38b85880090c0917d8135c55aa261",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_busy_08",
@@ -20590,7 +20625,12 @@
    "sourceId": "busy-19:seed=240982",
    "theme": "theme_busy",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.312
+   "separation": 4.312,
+   "hi": "art/theme_busy_08.hi.6139dbce132e.webp",
+   "hiBytes": 402608,
+   "hiSha256": "6139dbce132e11d137744370b75bd9adb331863181ad2b27803b8519754ede75",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_busy_09",
@@ -20693,7 +20733,12 @@
    "sourceId": "busy-26:seed=241031",
    "theme": "theme_busy",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.516
+   "separation": 4.516,
+   "hi": "art/theme_busy_09.hi.0f2cc5d84ecb.webp",
+   "hiBytes": 317290,
+   "hiSha256": "0f2cc5d84ecbfda91269fa689db4b87d1329be0aaed4f67b691fae81f22af944",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_busy_10",
@@ -20796,7 +20841,12 @@
    "sourceId": "busy-17:seed=240968",
    "theme": "theme_busy",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.409
+   "separation": 4.409,
+   "hi": "art/theme_busy_10.hi.3186c07f0bd9.webp",
+   "hiBytes": 176734,
+   "hiSha256": "3186c07f0bd9a8cdb289bf3ee011faf7445ecf5747fc1066b9c6a6a113cb43d7",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_busy_11",
@@ -20899,7 +20949,12 @@
    "sourceId": "busy-24:seed=241017",
    "theme": "theme_busy",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.941
+   "separation": 4.941,
+   "hi": "art/theme_busy_11.hi.7440d48a5a16.webp",
+   "hiBytes": 386822,
+   "hiSha256": "7440d48a5a168aca998a7dff8f0a96b14c44707c403ee62001a03b23124f38eb",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_busy_12",
@@ -21002,7 +21057,12 @@
    "sourceId": "busy-11:seed=240926",
    "theme": "theme_busy",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.422
+   "separation": 3.422,
+   "hi": "art/theme_busy_12.hi.90e6b038b897.webp",
+   "hiBytes": 295402,
+   "hiSha256": "90e6b038b897ae891fe09e8df035186fb127045c81ba1a0be97c756656178b3f",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_color_01",
@@ -21104,7 +21164,12 @@
    "sourceId": "color-12:seed=240569",
    "theme": "theme_color",
    "contentReview": "pass-2026-12-05",
-   "separation": 8.169
+   "separation": 8.169,
+   "hi": "art/theme_color_01.hi.d3ff8ba1bc4f.webp",
+   "hiBytes": 477432,
+   "hiSha256": "d3ff8ba1bc4f08dbd20959cd7eb631aeb047ae903000aa5c2c1a409b89cfc3a0",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_color_02",
@@ -21206,7 +21271,12 @@
    "sourceId": "color-24:seed=240653",
    "theme": "theme_color",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.948
+   "separation": 4.948,
+   "hi": "art/theme_color_02.hi.013331be353c.webp",
+   "hiBytes": 339686,
+   "hiSha256": "013331be353c1c6bd79d00d256c61c726e79ddcc055c82bc73f81d3e05956faf",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_color_03",
@@ -21308,7 +21378,12 @@
    "sourceId": "color-06:seed=240527",
    "theme": "theme_color",
    "contentReview": "pass-2026-12-05",
-   "separation": 6.475
+   "separation": 6.475,
+   "hi": "art/theme_color_03.hi.6cc81a710cfc.webp",
+   "hiBytes": 363970,
+   "hiSha256": "6cc81a710cfce32873a5a39144c146f940c2281dbdadece53a712384d95c52e5",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_color_04",
@@ -21410,7 +21485,12 @@
    "sourceId": "color-07:seed=240534",
    "theme": "theme_color",
    "contentReview": "pass-2026-12-05",
-   "separation": 7.21
+   "separation": 7.21,
+   "hi": "art/theme_color_04.hi.2908f052ac41.webp",
+   "hiBytes": 565348,
+   "hiSha256": "2908f052ac4158487dd1b33ebc897d9d0c8ff8a2a7be3f0856a152ccb5a269e3",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_color_05",
@@ -21512,7 +21592,12 @@
    "sourceId": "color-01:seed=240492",
    "theme": "theme_color",
    "contentReview": "pass-2026-12-05",
-   "separation": 7.998
+   "separation": 7.998,
+   "hi": "art/theme_color_05.hi.df6dae29f2fd.webp",
+   "hiBytes": 513696,
+   "hiSha256": "df6dae29f2fd0097cc9cdeb2686b2ea94046e9fff34589b92f5930606e221b74",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_color_06",
@@ -21614,7 +21699,12 @@
    "sourceId": "color-13:seed=240576",
    "theme": "theme_color",
    "contentReview": "pass-2026-12-05",
-   "separation": 7.166
+   "separation": 7.166,
+   "hi": "art/theme_color_06.hi.647984352fa7.webp",
+   "hiBytes": 509928,
+   "hiSha256": "647984352fa7dd6cbe6975cf4ddb343c09e47b717909f468d61611e574cfa655",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_color_07",
@@ -21716,7 +21806,12 @@
    "sourceId": "color-04:seed=240513",
    "theme": "theme_color",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.89
+   "separation": 5.89,
+   "hi": "art/theme_color_07.hi.31a875d42eef.webp",
+   "hiBytes": 233882,
+   "hiSha256": "31a875d42eef4d6160e0cd43d9f7bed5e4d6cd565866be66709a1f217e240d3e",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_color_08",
@@ -21818,7 +21913,12 @@
    "sourceId": "color-15:seed=240590",
    "theme": "theme_color",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.945
+   "separation": 5.945,
+   "hi": "art/theme_color_08.hi.13cc601b61ae.webp",
+   "hiBytes": 372562,
+   "hiSha256": "13cc601b61ae2e353bb49486fc48f0a8c73e4da4bd9405f4631150897343bec0",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_color_09",
@@ -21920,7 +22020,12 @@
    "sourceId": "color-17:seed=240604",
    "theme": "theme_color",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.915
+   "separation": 4.915,
+   "hi": "art/theme_color_09.hi.10ce29e927cb.webp",
+   "hiBytes": 519032,
+   "hiSha256": "10ce29e927cb0314c0bd4cf7369d5fbac33237482cd438d45c99702304f5a8c8",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_color_10",
@@ -22022,7 +22127,12 @@
    "sourceId": "color-21:seed=240632",
    "theme": "theme_color",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.936
+   "separation": 5.936,
+   "hi": "art/theme_color_10.hi.810541f0302d.webp",
+   "hiBytes": 355110,
+   "hiSha256": "810541f0302d84bca05bbd3c7ff642a330730b33db9e1ad8c2c4420246a4c565",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_color_11",
@@ -22124,7 +22234,12 @@
    "sourceId": "color-11:seed=240562",
    "theme": "theme_color",
    "contentReview": "pass-2026-12-05",
-   "separation": 7.988
+   "separation": 7.988,
+   "hi": "art/theme_color_11.hi.0bcddeedec84.webp",
+   "hiBytes": 418542,
+   "hiSha256": "0bcddeedec8486e071d2d6192c9ab015af7ee4108a655dc1926ae19d437f8206",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_color_12",
@@ -22226,7 +22341,12 @@
    "sourceId": "color-02:seed=240499",
    "theme": "theme_color",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.232
+   "separation": 4.232,
+   "hi": "art/theme_color_12.hi.a99023f99919.webp",
+   "hiBytes": 327358,
+   "hiSha256": "a99023f999193d3aad103ba1f72452279704788680a56560f5492a62f0e01256",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_cozy_01",
@@ -22328,7 +22448,12 @@
    "sourceId": "cozy-22:seed=241213",
    "theme": "theme_cozy",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.134
+   "separation": 3.134,
+   "hi": "art/theme_cozy_01.hi.f21108d61612.webp",
+   "hiBytes": 430282,
+   "hiSha256": "f21108d6161278ea8e68428b436e042e3c7d068f596d03c8832d648f6fcf3d09",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_cozy_02",
@@ -22430,7 +22555,12 @@
    "sourceId": "cozy-12:seed=241143",
    "theme": "theme_cozy",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.737
+   "separation": 3.737,
+   "hi": "art/theme_cozy_02.hi.6e0009e160cb.webp",
+   "hiBytes": 383342,
+   "hiSha256": "6e0009e160cb3dc3d54ad01985f3da592205534c3cbfbc38fbc9ab575581d4ce",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_cozy_03",
@@ -22532,7 +22662,12 @@
    "sourceId": "cozy-26:seed=241241",
    "theme": "theme_cozy",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.449
+   "separation": 4.449,
+   "hi": "art/theme_cozy_03.hi.4cbf060f58ba.webp",
+   "hiBytes": 380548,
+   "hiSha256": "4cbf060f58ba05e58e7d67c0e3f9d7f17073fabb034870a2810df179c1aedf5e",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_cozy_04",
@@ -22634,7 +22769,12 @@
    "sourceId": "cozy-01:seed=241066",
    "theme": "theme_cozy",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.102
+   "separation": 4.102,
+   "hi": "art/theme_cozy_04.hi.0e2cf7e4493e.webp",
+   "hiBytes": 376448,
+   "hiSha256": "0e2cf7e4493e44008e945f18e53b0017159f58ada6892daa00ff912c8ee59f5b",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_cozy_05",
@@ -22736,7 +22876,12 @@
    "sourceId": "cozy-07:seed=241108",
    "theme": "theme_cozy",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.176
+   "separation": 4.176,
+   "hi": "art/theme_cozy_05.hi.fe81cf8036db.webp",
+   "hiBytes": 621816,
+   "hiSha256": "fe81cf8036db5502111c07ac46e23d641c4803948a4e74e6255e3f029e4406c3",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_cozy_06",
@@ -22838,7 +22983,12 @@
    "sourceId": "cozy-25:seed=241234",
    "theme": "theme_cozy",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.333
+   "separation": 3.333,
+   "hi": "art/theme_cozy_06.hi.54347409f0f2.webp",
+   "hiBytes": 300702,
+   "hiSha256": "54347409f0f2115afdee0641ecb5da795d0c6a609f36c0a7408ca674a9455c28",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_cozy_07",
@@ -22940,7 +23090,12 @@
    "sourceId": "cozy-20:seed=241199",
    "theme": "theme_cozy",
    "contentReview": "pass-2026-12-05",
-   "separation": 2.673
+   "separation": 2.673,
+   "hi": "art/theme_cozy_07.hi.79053ea42080.webp",
+   "hiBytes": 184044,
+   "hiSha256": "79053ea42080cabfbffed171c88807cbf248ae41f619475b69b565e94e4beef6",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_cozy_08",
@@ -23042,7 +23197,12 @@
    "sourceId": "cozy-15:seed=241164",
    "theme": "theme_cozy",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.866
+   "separation": 3.866,
+   "hi": "art/theme_cozy_08.hi.43f41bc22e44.webp",
+   "hiBytes": 241018,
+   "hiSha256": "43f41bc22e44fbdd15777879f96992a4d76a1be7f54baf1f9800df969db612a4",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_door_01",
@@ -23144,7 +23304,12 @@
    "sourceId": "door-11:seed=240744",
    "theme": "theme_door",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.327
+   "separation": 4.327,
+   "hi": "art/theme_door_01.hi.7d443084dde9.webp",
+   "hiBytes": 716584,
+   "hiSha256": "7d443084dde9e452b4eb5da4a6f525593d87df70c508c2251a581e598a28beed",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_door_02",
@@ -23246,7 +23411,12 @@
    "sourceId": "door-05:seed=240702",
    "theme": "theme_door",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.472
+   "separation": 3.472,
+   "hi": "art/theme_door_02.hi.f319e1f7f505.webp",
+   "hiBytes": 589296,
+   "hiSha256": "f319e1f7f5051a50663b9600d0e8790c1853f1ff8996eda1fdf201e23c619212",
+   "hiW": 2304,
+   "hiH": 3072
   },
   {
    "id": "theme_door_03",
@@ -23348,7 +23518,12 @@
    "sourceId": "door-03:seed=240688",
    "theme": "theme_door",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.351
+   "separation": 4.351,
+   "hi": "art/theme_door_03.hi.d698f6d0c6ee.webp",
+   "hiBytes": 315118,
+   "hiSha256": "d698f6d0c6ee95cca97087f80cb162d06295303610598c0fcf18a9ff00b7b5ed",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_door_04",
@@ -23450,7 +23625,12 @@
    "sourceId": "door-23:seed=240828",
    "theme": "theme_door",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.256
+   "separation": 3.256,
+   "hi": "art/theme_door_04.hi.239fe4f90f98.webp",
+   "hiBytes": 464486,
+   "hiSha256": "239fe4f90f981db4c22b35940db5111085b90de8c969e33fde6fb1d22f005ddf",
+   "hiW": 2304,
+   "hiH": 3072
   },
   {
    "id": "theme_door_05",
@@ -23552,7 +23732,12 @@
    "sourceId": "door-04:seed=240695",
    "theme": "theme_door",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.527
+   "separation": 4.527,
+   "hi": "art/theme_door_05.hi.5a01cb941c1f.webp",
+   "hiBytes": 713206,
+   "hiSha256": "5a01cb941c1f7d6c909e5eb8851ea30c7510ed0079d3c69c24d26d3c2382068e",
+   "hiW": 2304,
+   "hiH": 3072
   },
   {
    "id": "theme_door_06",
@@ -23654,7 +23839,12 @@
    "sourceId": "door-07:seed=240716",
    "theme": "theme_door",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.288
+   "separation": 3.288,
+   "hi": "art/theme_door_06.hi.ff6fe259f757.webp",
+   "hiBytes": 315318,
+   "hiSha256": "ff6fe259f7571b5c3f4269056a980ea85f8f59578b83fa624312ca2fff006ced",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_door_07",
@@ -23756,7 +23946,12 @@
    "sourceId": "door-10:seed=240737",
    "theme": "theme_door",
    "contentReview": "pass-2026-12-05",
-   "separation": 2.949
+   "separation": 2.949,
+   "hi": "art/theme_door_07.hi.a0bb8549470d.webp",
+   "hiBytes": 846556,
+   "hiSha256": "a0bb8549470dd1c1a06dff2305270bf172c7f529110ff724646864125d74ab92",
+   "hiW": 2304,
+   "hiH": 3072
   },
   {
    "id": "theme_door_08",
@@ -23858,7 +24053,12 @@
    "sourceId": "door-12:seed=240751",
    "theme": "theme_door",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.524
+   "separation": 3.524,
+   "hi": "art/theme_door_08.hi.ce9d1cdcf22e.webp",
+   "hiBytes": 327254,
+   "hiSha256": "ce9d1cdcf22ed8e1117b8154f2c97792849695da9568928aab112c8519e7be52",
+   "hiW": 2304,
+   "hiH": 3072
   },
   {
    "id": "theme_door_09",
@@ -23960,7 +24160,12 @@
    "sourceId": "door-21:seed=240814",
    "theme": "theme_door",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.239
+   "separation": 4.239,
+   "hi": "art/theme_door_09.hi.87324d48018d.webp",
+   "hiBytes": 267356,
+   "hiSha256": "87324d48018d005cbd9a7a884c426b501fd4a484a5c47c8780bde63e05e9f4f5",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_door_10",
@@ -24062,7 +24267,12 @@
    "sourceId": "door-18:seed=240793",
    "theme": "theme_door",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.284
+   "separation": 3.284,
+   "hi": "art/theme_door_10.hi.d00aa6de38a8.webp",
+   "hiBytes": 425252,
+   "hiSha256": "d00aa6de38a8b21b675f9bb17ad959bd9c32a13ddf143798768a372d121703dd",
+   "hiW": 2304,
+   "hiH": 3072
   },
   {
    "id": "theme_door_11",
@@ -24164,7 +24374,12 @@
    "sourceId": "door-13:seed=240758",
    "theme": "theme_door",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.335
+   "separation": 4.335,
+   "hi": "art/theme_door_11.hi.43617e8d785b.webp",
+   "hiBytes": 306894,
+   "hiSha256": "43617e8d785bb374d3ad12a14b5d36e8b61cd5618bac896459ad148d025dbff5",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_fantasy_01",
@@ -24267,7 +24482,12 @@
    "sourceId": "fantasy-16:seed=241535",
    "theme": "theme_fantasy",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.594
+   "separation": 3.594,
+   "hi": "art/theme_fantasy_01.hi.25464ccc5341.webp",
+   "hiBytes": 327234,
+   "hiSha256": "25464ccc5341558bfd1377cd458a0db3ccafc4a922380725db2700347d529b22",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_fantasy_02",
@@ -24370,7 +24590,12 @@
    "sourceId": "fantasy-18:seed=241549",
    "theme": "theme_fantasy",
    "contentReview": "pass-2026-12-05",
-   "separation": 6.285
+   "separation": 6.285,
+   "hi": "art/theme_fantasy_02.hi.099afc085659.webp",
+   "hiBytes": 329198,
+   "hiSha256": "099afc08565955a92c264bc606c47bc9a18ee2b1c6866adfec9aeb3245f209c6",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_fantasy_03",
@@ -24473,7 +24698,12 @@
    "sourceId": "fantasy-23:seed=241584",
    "theme": "theme_fantasy",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.672
+   "separation": 3.672,
+   "hi": "art/theme_fantasy_03.hi.76002ab0e624.webp",
+   "hiBytes": 462604,
+   "hiSha256": "76002ab0e624022f73b5c1e00c89b16baa58b8f51eb2d026f79c10823961ed1a",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_fantasy_04",
@@ -24576,7 +24806,12 @@
    "sourceId": "fantasy-06:seed=241465",
    "theme": "theme_fantasy",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.683
+   "separation": 5.683,
+   "hi": "art/theme_fantasy_04.hi.5fba53f1b3db.webp",
+   "hiBytes": 255722,
+   "hiSha256": "5fba53f1b3dbb59260eabb72f59deb02ce1b1b7774451111f8c36e5568b28e77",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_fantasy_05",
@@ -24679,7 +24914,12 @@
    "sourceId": "fantasy-14:seed=241521",
    "theme": "theme_fantasy",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.698
+   "separation": 3.698,
+   "hi": "art/theme_fantasy_05.hi.828ae9531499.webp",
+   "hiBytes": 385352,
+   "hiSha256": "828ae9531499a01c5a5692264dcd07be6a02e990440881b7de502eb5b9c873d7",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_fantasy_06",
@@ -24782,7 +25022,12 @@
    "sourceId": "fantasy-03:seed=241444",
    "theme": "theme_fantasy",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.087
+   "separation": 4.087,
+   "hi": "art/theme_fantasy_06.hi.344c502be17e.webp",
+   "hiBytes": 205364,
+   "hiSha256": "344c502be17ef624cb0b9f17c85c333d9481d77960925812b68db51322131f3a",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_fantasy_07",
@@ -24885,7 +25130,12 @@
    "sourceId": "fantasy-08:seed=241479",
    "theme": "theme_fantasy",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.223
+   "separation": 5.223,
+   "hi": "art/theme_fantasy_07.hi.314b77db1625.webp",
+   "hiBytes": 215136,
+   "hiSha256": "314b77db1625945c17cf9ce5ea5e187acad5e4591e34005c07a441f57b99628d",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_fantasy_08",
@@ -24988,7 +25238,12 @@
    "sourceId": "fantasy-24:seed=241591",
    "theme": "theme_fantasy",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.1
+   "separation": 4.1,
+   "hi": "art/theme_fantasy_08.hi.45258feabefc.webp",
+   "hiBytes": 280312,
+   "hiSha256": "45258feabefc4ba323706da76165479df5deda2b40271a1c626b649d896bdc30",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_fantasy_09",
@@ -25091,7 +25346,12 @@
    "sourceId": "fantasy-21:seed=241570",
    "theme": "theme_fantasy",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.862
+   "separation": 3.862,
+   "hi": "art/theme_fantasy_09.hi.39571831d6b6.webp",
+   "hiBytes": 223654,
+   "hiSha256": "39571831d6b632e5b807418783ce9e8f3399c0d626cc55a7790a12bc5551724c",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_food_01",
@@ -25193,7 +25453,12 @@
    "sourceId": "food-21:seed=240450",
    "theme": "theme_food",
    "contentReview": "pass-2026-12-05",
-   "separation": 6.274
+   "separation": 6.274,
+   "hi": "art/theme_food_01.hi.c0c29868ffa4.webp",
+   "hiBytes": 572970,
+   "hiSha256": "c0c29868ffa46f0769eaca37142514a52e0a249adbc8dc0555294c55260572c4",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_food_02",
@@ -25295,7 +25560,12 @@
    "sourceId": "food-11:seed=240380",
    "theme": "theme_food",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.765
+   "separation": 4.765,
+   "hi": "art/theme_food_02.hi.eb8ba04aa4f4.webp",
+   "hiBytes": 277998,
+   "hiSha256": "eb8ba04aa4f49fdc1f2028144db4918e8027db520885a66d74ba61a6c4d54952",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_food_03",
@@ -25397,7 +25667,12 @@
    "sourceId": "food-24:seed=240471",
    "theme": "theme_food",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.535
+   "separation": 4.535,
+   "hi": "art/theme_food_03.hi.7533c4acbc38.webp",
+   "hiBytes": 578578,
+   "hiSha256": "7533c4acbc38ab1d5bc4369b96e772ff56013f7ea16b6b78e001a5841174ff77",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_food_04",
@@ -25499,7 +25774,12 @@
    "sourceId": "food-04:seed=240331",
    "theme": "theme_food",
    "contentReview": "pass-2026-12-05",
-   "separation": 6.117
+   "separation": 6.117,
+   "hi": "art/theme_food_04.hi.0905e64fee68.webp",
+   "hiBytes": 468286,
+   "hiSha256": "0905e64fee68182e33c335cfd95a8e47517c2b7ee597b1770fa9dc516b74f9c6",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_food_05",
@@ -25601,7 +25881,12 @@
    "sourceId": "food-19:seed=240436",
    "theme": "theme_food",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.695
+   "separation": 3.695,
+   "hi": "art/theme_food_05.hi.344ffc4b5c9c.webp",
+   "hiBytes": 507794,
+   "hiSha256": "344ffc4b5c9c175f7e3c157a654a8ded4b8fa1e55f88847a0ece24551b5643ea",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_food_06",
@@ -25703,7 +25988,12 @@
    "sourceId": "food-06:seed=240345",
    "theme": "theme_food",
    "contentReview": "pass-2026-12-05",
-   "separation": 6.078
+   "separation": 6.078,
+   "hi": "art/theme_food_06.hi.1de84c6654d3.webp",
+   "hiBytes": 504344,
+   "hiSha256": "1de84c6654d32dd3e1bd347c79376eba89c580ee6d420da2c47211b8ae4767dc",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_food_07",
@@ -25805,7 +26095,12 @@
    "sourceId": "food-09:seed=240366",
    "theme": "theme_food",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.339
+   "separation": 4.339,
+   "hi": "art/theme_food_07.hi.5bc15dbf4296.webp",
+   "hiBytes": 340080,
+   "hiSha256": "5bc15dbf429685e3709b7faca80d25916b171c5bd712af926dd69be7c64e41c3",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_food_08",
@@ -25907,7 +26202,12 @@
    "sourceId": "food-26:seed=240485",
    "theme": "theme_food",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.649
+   "separation": 5.649,
+   "hi": "art/theme_food_08.hi.b90a0ca8ebcc.webp",
+   "hiBytes": 330678,
+   "hiSha256": "b90a0ca8ebcccfe1764ecd9ac506d87516cdd96230ff5b56fc53341bb8542af0",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_food_09",
@@ -26009,7 +26309,12 @@
    "sourceId": "food-08:seed=240359",
    "theme": "theme_food",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.845
+   "separation": 4.845,
+   "hi": "art/theme_food_09.hi.b4821ad1fc7f.webp",
+   "hiBytes": 225366,
+   "hiSha256": "b4821ad1fc7f69a02a1c613392b38d60e0072917aba2fb4b24fc59b1bda14ab2",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_food_10",
@@ -26111,7 +26416,12 @@
    "sourceId": "food-07:seed=240352",
    "theme": "theme_food",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.473
+   "separation": 4.473,
+   "hi": "art/theme_food_10.hi.a8d07cfb8528.webp",
+   "hiBytes": 543878,
+   "hiSha256": "a8d07cfb85285ff5d52be2d51f84f6657e6d5b70909607a0b5fffaf0f1d11b60",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_food_11",
@@ -26213,7 +26523,12 @@
    "sourceId": "food-25:seed=240478",
    "theme": "theme_food",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.836
+   "separation": 5.836,
+   "hi": "art/theme_food_11.hi.bc9765168de0.webp",
+   "hiBytes": 333466,
+   "hiSha256": "bc9765168de0ae9e97bd05670fc11075f81c86fa144547755c39d206b7ca2f7a",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_food_12",
@@ -26315,7 +26630,12 @@
    "sourceId": "food-16:seed=240415",
    "theme": "theme_food",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.7
+   "separation": 4.7,
+   "hi": "art/theme_food_12.hi.76bc9e3591e0.webp",
+   "hiBytes": 427386,
+   "hiSha256": "76bc9e3591e0f1d77106d8e5bf6a5ce90fcb6a80c117a63e357296dbc669b564",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_garden_01",
@@ -26417,7 +26737,12 @@
    "sourceId": "garden-04:seed=241269",
    "theme": "theme_garden",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.445
+   "separation": 5.445,
+   "hi": "art/theme_garden_01.hi.b6d383732ec7.webp",
+   "hiBytes": 352568,
+   "hiSha256": "b6d383732ec7284c8965558d1bd453ea8f1685e15f41b8832febd2de377283d4",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_garden_02",
@@ -26519,7 +26844,12 @@
    "sourceId": "garden-06:seed=241283",
    "theme": "theme_garden",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.18
+   "separation": 3.18,
+   "hi": "art/theme_garden_02.hi.44c8a5243b3f.webp",
+   "hiBytes": 524560,
+   "hiSha256": "44c8a5243b3f83c6b4a24c47047526f79b0495579808a33c3dc709fc0fbdb9e8",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_garden_03",
@@ -26621,7 +26951,12 @@
    "sourceId": "garden-02:seed=241255",
    "theme": "theme_garden",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.678
+   "separation": 4.678,
+   "hi": "art/theme_garden_03.hi.4602a4737caf.webp",
+   "hiBytes": 544548,
+   "hiSha256": "4602a4737caf70cf1a6dc281c91209662f6c29e18ab3ec9aad3c0ecbca493764",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_garden_04",
@@ -26723,7 +27058,12 @@
    "sourceId": "garden-08:seed=241297",
    "theme": "theme_garden",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.971
+   "separation": 3.971,
+   "hi": "art/theme_garden_04.hi.5bfeb15292b0.webp",
+   "hiBytes": 668220,
+   "hiSha256": "5bfeb15292b0e8547a42c962d8e0a5d6e3c482b2908c816062cdbe108d69f963",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_garden_05",
@@ -26825,7 +27165,12 @@
    "sourceId": "garden-01:seed=241248",
    "theme": "theme_garden",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.347
+   "separation": 3.347,
+   "hi": "art/theme_garden_05.hi.1008f4ca969a.webp",
+   "hiBytes": 377644,
+   "hiSha256": "1008f4ca969afb828c316fa193eb281ab5d41d92ecb41fb24b002b328386cfe0",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_garden_06",
@@ -26927,7 +27272,12 @@
    "sourceId": "garden-21:seed=241388",
    "theme": "theme_garden",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.13
+   "separation": 5.13,
+   "hi": "art/theme_garden_06.hi.77925177af37.webp",
+   "hiBytes": 355262,
+   "hiSha256": "77925177af37452e3da370933948517f28e3893bf618f8996c045066b0c0bf76",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_garden_07",
@@ -27029,7 +27379,12 @@
    "sourceId": "garden-23:seed=241402",
    "theme": "theme_garden",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.199
+   "separation": 3.199,
+   "hi": "art/theme_garden_07.hi.508bc19e4336.webp",
+   "hiBytes": 595284,
+   "hiSha256": "508bc19e4336165488408a97b9f15492aae9561d36ccfd0f9f5c87613532ab70",
+   "hiW": 2304,
+   "hiH": 3072
   },
   {
    "id": "theme_garden_08",
@@ -27131,7 +27486,12 @@
    "sourceId": "garden-25:seed=241416",
    "theme": "theme_garden",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.842
+   "separation": 4.842,
+   "hi": "art/theme_garden_08.hi.9a97a06766fe.webp",
+   "hiBytes": 706818,
+   "hiSha256": "9a97a06766fea2c31797c47249c5a6be885b41e0784ca4943eb5a05450daada2",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_garden_09",
@@ -27233,7 +27593,12 @@
    "sourceId": "garden-13:seed=241332",
    "theme": "theme_garden",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.117
+   "separation": 5.117,
+   "hi": "art/theme_garden_09.hi.6c347c76801b.webp",
+   "hiBytes": 553186,
+   "hiSha256": "6c347c76801b0e0da8025e472a9dff552b6c3ec087f2aa7f91e711425b7be1c0",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_garden_10",
@@ -27335,7 +27700,12 @@
    "sourceId": "garden-22:seed=241395",
    "theme": "theme_garden",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.808
+   "separation": 3.808,
+   "hi": "art/theme_garden_10.hi.96fe21198e32.webp",
+   "hiBytes": 663122,
+   "hiSha256": "96fe21198e3263502be2168f37ad1a1b89451bcaa66e242b0812d1b6fa9e2cc8",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_garden_11",
@@ -27437,7 +27807,12 @@
    "sourceId": "garden-07:seed=241290",
    "theme": "theme_garden",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.611
+   "separation": 3.611,
+   "hi": "art/theme_garden_11.hi.99982055b861.webp",
+   "hiBytes": 857530,
+   "hiSha256": "99982055b8610f1e21af102139e7144778f7aa3a9800ea753c8709a38c37b36e",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_garden_12",
@@ -27539,7 +27914,12 @@
    "sourceId": "garden-14:seed=241339",
    "theme": "theme_garden",
    "contentReview": "pass-2026-12-05",
-   "separation": 2.978
+   "separation": 2.978,
+   "hi": "art/theme_garden_12.hi.12569f7c3493.webp",
+   "hiBytes": 743580,
+   "hiSha256": "12569f7c3493a4f3a302218298671b03a02bde941a0f7e4f01485dffa86a1626",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_pattern_01",
@@ -27641,7 +28021,12 @@
    "sourceId": "pattern-06:seed=242011",
    "theme": "theme_pattern",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.874
+   "separation": 3.874,
+   "hi": "art/theme_pattern_01.hi.4d625bc6fd40.webp",
+   "hiBytes": 792186,
+   "hiSha256": "4d625bc6fd403c40a76375565dce1d276b1d527715aad837c251cc45c1abb5c1",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_pattern_02",
@@ -27743,7 +28128,12 @@
    "sourceId": "pattern-04:seed=241997",
    "theme": "theme_pattern",
    "contentReview": "pass-2026-12-05",
-   "separation": 2.973
+   "separation": 2.973,
+   "hi": "art/theme_pattern_02.hi.358882e4183c.webp",
+   "hiBytes": 599710,
+   "hiSha256": "358882e4183c23a6fafd269aa3a16470be45d26f40d0d85d3e5f2449c8665bfa",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_pattern_03",
@@ -27845,7 +28235,12 @@
    "sourceId": "pattern-03:seed=241990",
    "theme": "theme_pattern",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.198
+   "separation": 3.198,
+   "hi": "art/theme_pattern_03.hi.488fef6214b7.webp",
+   "hiBytes": 614308,
+   "hiSha256": "488fef6214b7c9ad42f0e8ff2290354c84532af09d57665f7605aed4b963c062",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_pattern_04",
@@ -27947,7 +28342,12 @@
    "sourceId": "pattern-10:seed=242039",
    "theme": "theme_pattern",
    "contentReview": "pass-2026-12-05",
-   "separation": 2.732
+   "separation": 2.732,
+   "hi": "art/theme_pattern_04.hi.983ebfc3cab5.webp",
+   "hiBytes": 617950,
+   "hiSha256": "983ebfc3cab5e4ae09b0bfe826a3c57414451259934a0359bac48d90ae203c17",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_pattern_05",
@@ -28049,7 +28449,12 @@
    "sourceId": "pattern-12:seed=242053",
    "theme": "theme_pattern",
    "contentReview": "pass-2026-12-05",
-   "separation": 1.865
+   "separation": 1.865,
+   "hi": "art/theme_pattern_05.hi.d4dd53b0be50.webp",
+   "hiBytes": 788274,
+   "hiSha256": "d4dd53b0be50c0b738e70c0ae1d2870ccc3bef1194b2ff89793ff4c50ad4a2e9",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_ride_01",
@@ -28151,7 +28556,12 @@
    "sourceId": "ride-21:seed=241934",
    "theme": "theme_ride",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.366
+   "separation": 4.366,
+   "hi": "art/theme_ride_01.hi.c2862e71fcec.webp",
+   "hiBytes": 894292,
+   "hiSha256": "c2862e71fcecafa223ec488185e9c6026576eab0768632261b1faf124914d675",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_ride_02",
@@ -28253,7 +28663,12 @@
    "sourceId": "ride-23:seed=241948",
    "theme": "theme_ride",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.936
+   "separation": 5.936,
+   "hi": "art/theme_ride_02.hi.42312b684e72.webp",
+   "hiBytes": 495714,
+   "hiSha256": "42312b684e7203cec32434ff4fcc96c3439d6c5fd7d009694a4ab9e07db1dfb7",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_ride_03",
@@ -28355,7 +28770,12 @@
    "sourceId": "ride-06:seed=241829",
    "theme": "theme_ride",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.558
+   "separation": 3.558,
+   "hi": "art/theme_ride_03.hi.ebf0ef510b6d.webp",
+   "hiBytes": 812760,
+   "hiSha256": "ebf0ef510b6d9b09de883e19fbeb64440075b6449a819e8e9d04b5b6bba330d8",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_ride_04",
@@ -28457,7 +28877,12 @@
    "sourceId": "ride-20:seed=241927",
    "theme": "theme_ride",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.46
+   "separation": 3.46,
+   "hi": "art/theme_ride_04.hi.483c36522aaf.webp",
+   "hiBytes": 398886,
+   "hiSha256": "483c36522aaf6af76ea88def1dbb4e05080fb83c228de0ecf0e4c55e4cf7a81a",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_ride_05",
@@ -28559,7 +28984,12 @@
    "sourceId": "ride-07:seed=241836",
    "theme": "theme_ride",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.825
+   "separation": 3.825,
+   "hi": "art/theme_ride_05.hi.348b5d56fed7.webp",
+   "hiBytes": 278730,
+   "hiSha256": "348b5d56fed75e2a50097e1fec14fe9ae5d7e927ba9f604e0c72afca713f11d2",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_ride_06",
@@ -28661,7 +29091,12 @@
    "sourceId": "ride-08:seed=241843",
    "theme": "theme_ride",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.379
+   "separation": 4.379,
+   "hi": "art/theme_ride_06.hi.59b0bcd025b9.webp",
+   "hiBytes": 262150,
+   "hiSha256": "59b0bcd025b945c745fa2111755b92cd0744cbb21cf948b80c4a79f6dd553b36",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_ride_07",
@@ -28763,7 +29198,12 @@
    "sourceId": "ride-13:seed=241878",
    "theme": "theme_ride",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.052
+   "separation": 5.052,
+   "hi": "art/theme_ride_07.hi.ec7b5211dbaa.webp",
+   "hiBytes": 348558,
+   "hiSha256": "ec7b5211dbaa20c3ba80f07c13d3810c4c84fa382504a781cde4478fc1ac90d9",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_ride_08",
@@ -28866,7 +29306,12 @@
    "sourceId": "ride-18:seed=241913",
    "theme": "theme_ride",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.084
+   "separation": 4.084,
+   "hi": "art/theme_ride_08.hi.0aa548cd0f4a.webp",
+   "hiBytes": 352236,
+   "hiSha256": "0aa548cd0f4a72229775d13eafb2bff92e91a55750df39a01aac5368ccabb70f",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_ride_09",
@@ -28968,7 +29413,12 @@
    "sourceId": "ride-24:seed=241955",
    "theme": "theme_ride",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.68
+   "separation": 3.68,
+   "hi": "art/theme_ride_09.hi.c215040241a7.webp",
+   "hiBytes": 237738,
+   "hiSha256": "c215040241a70b46c8ed1a774b4b49de756242f4f6c880c5d6c6fd75ab588329",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_ride_10",
@@ -29070,7 +29520,12 @@
    "sourceId": "ride-14:seed=241885",
    "theme": "theme_ride",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.676
+   "separation": 3.676,
+   "hi": "art/theme_ride_10.hi.5d22b4c470db.webp",
+   "hiBytes": 445842,
+   "hiSha256": "5d22b4c470dbc286a0dec255961d9ff053bc92dde430df9d29b8d9c5a593d23a",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_ride_11",
@@ -29172,7 +29627,12 @@
    "sourceId": "ride-22:seed=241941",
    "theme": "theme_ride",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.012
+   "separation": 4.012,
+   "hi": "art/theme_ride_11.hi.803e51e3b686.webp",
+   "hiBytes": 466948,
+   "hiSha256": "803e51e3b686f144063a76981723fc4b09c29f326e6399d6f08c46bb12c6fca7",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_ride_12",
@@ -29274,7 +29734,12 @@
    "sourceId": "ride-03:seed=241808",
    "theme": "theme_ride",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.513
+   "separation": 3.513,
+   "hi": "art/theme_ride_12.hi.45800ead9cea.webp",
+   "hiBytes": 327690,
+   "hiSha256": "45800ead9ceab2b2bd55e4e7f252fcf528d73722bffb06410e676507a0fa834d",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_sea_01",
@@ -29376,7 +29841,12 @@
    "sourceId": "sea-02:seed=241619",
    "theme": "theme_sea",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.543
+   "separation": 4.543,
+   "hi": "art/theme_sea_01.hi.0717a240fbc6.webp",
+   "hiBytes": 540910,
+   "hiSha256": "0717a240fbc6cf4f9950373f26bc7e8910da06f83d65a7fc2cde59356a62a773",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_sea_02",
@@ -29478,7 +29948,12 @@
    "sourceId": "sea-01:seed=241612",
    "theme": "theme_sea",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.59
+   "separation": 5.59,
+   "hi": "art/theme_sea_02.hi.d928d7308006.webp",
+   "hiBytes": 594498,
+   "hiSha256": "d928d73080067c52a77c3c1e7248b5aa36c98b7cdb1e9f24e122bf7b83590a53",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_sea_03",
@@ -29580,7 +30055,12 @@
    "sourceId": "sea-08:seed=241661",
    "theme": "theme_sea",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.641
+   "separation": 5.641,
+   "hi": "art/theme_sea_03.hi.83c7ef9f29d1.webp",
+   "hiBytes": 428088,
+   "hiSha256": "83c7ef9f29d1576041fbccaefebb6582ce9fc0a441ffd3ca39cd4125e912ba17",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_sea_04",
@@ -29682,7 +30162,12 @@
    "sourceId": "sea-14:seed=241703",
    "theme": "theme_sea",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.737
+   "separation": 3.737,
+   "hi": "art/theme_sea_04.hi.dbffdf8d7e8c.webp",
+   "hiBytes": 529854,
+   "hiSha256": "dbffdf8d7e8cbd420989606b38ef55817db09cf70d0f56d5d1649d07ea859ce6",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_sea_05",
@@ -29784,7 +30269,12 @@
    "sourceId": "sea-24:seed=241773",
    "theme": "theme_sea",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.395
+   "separation": 5.395,
+   "hi": "art/theme_sea_05.hi.ebccd6f7bc9a.webp",
+   "hiBytes": 543244,
+   "hiSha256": "ebccd6f7bc9a5da7251bd4108e002035e46d105c1865e1faccac4ecd669de3d8",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_sea_06",
@@ -29886,7 +30376,12 @@
    "sourceId": "sea-03:seed=241626",
    "theme": "theme_sea",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.371
+   "separation": 4.371,
+   "hi": "art/theme_sea_06.hi.36ff1387d236.webp",
+   "hiBytes": 334098,
+   "hiSha256": "36ff1387d236758ac5a6cce8b61281c1d9a60fe8d2a2e351d1a75eb364b9247a",
+   "hiW": 2304,
+   "hiH": 3072
   },
   {
    "id": "theme_sea_07",
@@ -29988,7 +30483,12 @@
    "sourceId": "sea-13:seed=241696",
    "theme": "theme_sea",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.489
+   "separation": 3.489,
+   "hi": "art/theme_sea_07.hi.2134d8a31a7d.webp",
+   "hiBytes": 637608,
+   "hiSha256": "2134d8a31a7db4a877c0838e63739f6a5ca45e86907dfa4fad42882e8df5b78b",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_sea_08",
@@ -30090,7 +30590,12 @@
    "sourceId": "sea-05:seed=241640",
    "theme": "theme_sea",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.233
+   "separation": 5.233,
+   "hi": "art/theme_sea_08.hi.ecbba98b3064.webp",
+   "hiBytes": 337736,
+   "hiSha256": "ecbba98b306437dc1e97d9712763e15d8c8a669c306795827fd40bc1ad8dda09",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_sea_09",
@@ -30192,7 +30697,12 @@
    "sourceId": "sea-07:seed=241654",
    "theme": "theme_sea",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.152
+   "separation": 4.152,
+   "hi": "art/theme_sea_09.hi.58955636fd40.webp",
+   "hiBytes": 352328,
+   "hiSha256": "58955636fd401a2fb1acd779f88bcf0585944a88b1032f9a2712912b4f5596c1",
+   "hiW": 2304,
+   "hiH": 3072
   },
   {
    "id": "theme_sea_10",
@@ -30294,7 +30804,12 @@
    "sourceId": "sea-15:seed=241710",
    "theme": "theme_sea",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.728
+   "separation": 4.728,
+   "hi": "art/theme_sea_10.hi.5ba4f4c6afbf.webp",
+   "hiBytes": 505260,
+   "hiSha256": "5ba4f4c6afbf14b448d82b2afb712e23344cde9bd2ce0769ccea42a81e7306de",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_sea_11",
@@ -30498,7 +31013,12 @@
    "sourceId": "sea-11:seed=241682",
    "theme": "theme_sea",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.362
+   "separation": 3.362,
+   "hi": "art/theme_sea_12.hi.314f39dbf0ba.webp",
+   "hiBytes": 464446,
+   "hiSha256": "314f39dbf0ba34d01c6f3791b6f20f4308eb6bbbda92b8ab58167ee68903bcaa",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_space_01",
@@ -30601,7 +31121,12 @@
    "sourceId": "space-01:seed=242060",
    "theme": "theme_space",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.594
+   "separation": 3.594,
+   "hi": "art/theme_space_01.hi.f807deea8651.webp",
+   "hiBytes": 269632,
+   "hiSha256": "f807deea8651e8326cbe283ec0fe3bb01a8a568ad4d1904c4146f7b3104fd6ce",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_space_02",
@@ -30704,7 +31229,12 @@
    "sourceId": "space-05:seed=242088",
    "theme": "theme_space",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.676
+   "separation": 3.676,
+   "hi": "art/theme_space_02.hi.9f2fc683e0cf.webp",
+   "hiBytes": 264222,
+   "hiSha256": "9f2fc683e0cfd451eba77b146a5a8687d67555485d541f3cd901bce8a877a3e4",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_space_03",
@@ -30807,7 +31337,12 @@
    "sourceId": "space-09:seed=242116",
    "theme": "theme_space",
    "contentReview": "pass-2026-12-05",
-   "separation": 2.508
+   "separation": 2.508,
+   "hi": "art/theme_space_03.hi.2a83e9187797.webp",
+   "hiBytes": 236170,
+   "hiSha256": "2a83e91877970619feb87c564c3c1ecc78afaf65dee216ae5c834780f2d8336d",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_space_04",
@@ -30910,7 +31445,12 @@
    "sourceId": "space-07:seed=242102",
    "theme": "theme_space",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.485
+   "separation": 3.485,
+   "hi": "art/theme_space_04.hi.2f550309e142.webp",
+   "hiBytes": 237388,
+   "hiSha256": "2f550309e142618516d9c405b6c9057e56e56f79f64c6afdb5f0b53a744a2e29",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_winter_01",
@@ -31012,7 +31552,12 @@
    "sourceId": "winter-11:seed=240170",
    "theme": "theme_winter",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.145
+   "separation": 3.145,
+   "hi": "art/theme_winter_01.hi.4d53036fac49.webp",
+   "hiBytes": 234932,
+   "hiSha256": "4d53036fac49de478550cb3c2c6f1ab2d70057c007a53bd5c4c118240f593c48",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_winter_02",
@@ -31115,7 +31660,12 @@
    "sourceId": "winter-06:seed=240135",
    "theme": "theme_winter",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.091
+   "separation": 3.091,
+   "hi": "art/theme_winter_02.hi.d2d1cf2c5673.webp",
+   "hiBytes": 303234,
+   "hiSha256": "d2d1cf2c567366bdecf423c0a9a5e6aa821e093b1fd376abff1657bf20a0b2d9",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_winter_03",
@@ -31217,7 +31767,12 @@
    "sourceId": "winter-19:seed=240226",
    "theme": "theme_winter",
    "contentReview": "pass-2026-12-05",
-   "separation": 5.208
+   "separation": 5.208,
+   "hi": "art/theme_winter_03.hi.3fef28e2fad2.webp",
+   "hiBytes": 600422,
+   "hiSha256": "3fef28e2fad2a6f4ebe1b20f9aa60183951919538612d7122eec844864ed06cb",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_winter_04",
@@ -31319,7 +31874,12 @@
    "sourceId": "winter-12:seed=240177",
    "theme": "theme_winter",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.877
+   "separation": 4.877,
+   "hi": "art/theme_winter_04.hi.f33ca9a4a516.webp",
+   "hiBytes": 411752,
+   "hiSha256": "f33ca9a4a51603eb1a00d653a0ddba6d40dc6a1044404da872626f78fbd73455",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_winter_05",
@@ -31422,7 +31982,12 @@
    "sourceId": "winter-30:seed=240303",
    "theme": "theme_winter",
    "contentReview": "pass-2026-12-05",
-   "separation": 3.032
+   "separation": 3.032,
+   "hi": "art/theme_winter_05.hi.56b283d66b3e.webp",
+   "hiBytes": 398724,
+   "hiSha256": "56b283d66b3ee8343f6aeb2297974c6784ef277e5ff84d54101acf41d11ecacc",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_winter_06",
@@ -31524,7 +32089,12 @@
    "sourceId": "winter-04:seed=240121",
    "theme": "theme_winter",
    "contentReview": "pass-2026-12-05",
-   "separation": 6.074
+   "separation": 6.074,
+   "hi": "art/theme_winter_06.hi.898240368434.webp",
+   "hiBytes": 399468,
+   "hiSha256": "89824036843475335cef7a65d9fc8ef08e823dfa4fccec882efabbb3ea366b68",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_winter_07",
@@ -31626,7 +32196,12 @@
    "sourceId": "winter-18:seed=240219",
    "theme": "theme_winter",
    "contentReview": "pass-2026-12-05",
-   "separation": 2.61
+   "separation": 2.61,
+   "hi": "art/theme_winter_07.hi.7a86544e8e06.webp",
+   "hiBytes": 766560,
+   "hiSha256": "7a86544e8e0607ef210fa0acaeacd8870c2d4be725be91e778c4912ba16c45d1",
+   "hiW": 2304,
+   "hiH": 3072
   },
   {
    "id": "theme_winter_08",
@@ -31728,7 +32303,12 @@
    "sourceId": "winter-26:seed=240275",
    "theme": "theme_winter",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.391
+   "separation": 4.391,
+   "hi": "art/theme_winter_08.hi.93a2b36f17a0.webp",
+   "hiBytes": 508796,
+   "hiSha256": "93a2b36f17a0f23839310258b512d45e90084d2ddf2332536b7fcebb4e0c97eb",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_winter_09",
@@ -31831,7 +32411,12 @@
    "sourceId": "winter-23:seed=240254",
    "theme": "theme_winter",
    "contentReview": "pass-2026-12-05",
-   "separation": 1.684
+   "separation": 1.684,
+   "hi": "art/theme_winter_09.hi.e56771c4d973.webp",
+   "hiBytes": 383138,
+   "hiSha256": "e56771c4d973063fe164224a480ed1d17feff695008c139321cc16dbea654403",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_winter_10",
@@ -31933,7 +32518,12 @@
    "sourceId": "winter-09:seed=240156",
    "theme": "theme_winter",
    "contentReview": "pass-2026-12-05",
-   "separation": 1.373
+   "separation": 1.373,
+   "hi": "art/theme_winter_10.hi.6715ade896f5.webp",
+   "hiBytes": 531886,
+   "hiSha256": "6715ade896f5eadb75b5722c3d3e3ef87d18ed7424402c4cdfc31ddaa7aea647",
+   "hiW": 2304,
+   "hiH": 3072
   },
   {
    "id": "theme_winter_11",
@@ -32035,7 +32625,12 @@
    "sourceId": "winter-25:seed=240268",
    "theme": "theme_winter",
    "contentReview": "pass-2026-12-05",
-   "separation": 2.855
+   "separation": 2.855,
+   "hi": "art/theme_winter_11.hi.98b7c89c85c3.webp",
+   "hiBytes": 773548,
+   "hiSha256": "98b7c89c85c385a82138d3aca4463fdef5177569ea8df92be496a0e9ba44eaa8",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "theme_winter_12",
@@ -32137,7 +32732,12 @@
    "sourceId": "winter-07:seed=240142",
    "theme": "theme_winter",
    "contentReview": "pass-2026-12-05",
-   "separation": 4.152
+   "separation": 4.152,
+   "hi": "art/theme_winter_12.hi.58a1b3b59c71.webp",
+   "hiBytes": 302252,
+   "hiSha256": "58a1b3b59c71c9354cb513e059ea74572ac36f2121c793eda77e51ab2d942dec",
+   "hiW": 3072,
+   "hiH": 2304
   },
   {
    "id": "winter_art_01",
